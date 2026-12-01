@@ -100,17 +100,17 @@ your browser ant play the music lil bro
 <style>
   .edge-clock {
     position: fixed;
-    bottom: -14px;       /* Pulls the clock slightly below the bottom edge */
-    left: -18px;         /* Pulls the clock slightly past the left edge */
+    bottom: 0px;
+    left: 0px;
     font-family: 'Courier New', monospace;
-    font-size: 3.5rem;   /* Large text helps the cut-off effect look intentional */
+    font-size: 3.5rem;
     font-weight: bold;
-    color: #ffffff;
-    text-shadow: 0 0 10px #fff, 0 0 25px #00f3ff; /* Matches your glowing style */
-    line-height: 0.85;   /* Tightens line height so bottom clipping is clean */
-    user-select: none;   /* Prevents visitors from accidentally highlighting it */
-    pointer-events: none;/* Lets visitors click links underneath if it overlaps */
-    z-index: 1000;       /* Keeps it floating above other page content */
+    color: #000000;
+    text-shadow: 0 0 10px #564aff7b, 0 0 25px #6200ff;
+    line-height: 0.85;   
+    user-select: none;   
+    pointer-events: none;
+    z-index: 1000;
   }
 </style>
 
@@ -119,7 +119,6 @@ your browser ant play the music lil bro
 <script>
   function updateClock() {
     const now = new Date();
-    // Formats time as HH:MM:SS (24-hour). Remove { hour12: false } for AM/PM.
     const timeString = now.toLocaleTimeString([], { 
       hour: '2-digit', 
       minute: '2-digit', 
@@ -129,8 +128,8 @@ your browser ant play the music lil bro
     document.getElementById('live-clock').textContent = timeString;
   }
 
-  updateClock(); // Runs immediately so there is no 1-second delay on load
-  setInterval(updateClock, 1000); // Updates every second
+  updateClock();
+  setInterval(updateClock, 1000);
 </script>
 
 
