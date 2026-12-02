@@ -19,9 +19,27 @@
         <a href="PASSWORD.HTML" class="button PASSWORD">...</a>
     </body>
 
+<head>
+     <style>
+    .button {
+      display: inline-block;
+      padding: 10px 20px;
+     margin: 5px;
+     color: white;
+     text-decoration: none;
+     border-radius: 5px;
+     font-family: sans-serif;
+    }
+     /* rogueos button */
+    .PASSWORD { background-color: linear-gradiant(to right, pink, skyblue, black);}
+    .PASSWORD:hover { background-color: linear-gradiant(to right, pink, skyblue, black);}
+    .PASSWORD:hover { color: white;}
+    </style>
+</head>
+
 <audio id="bg-music" loop>
 <source src="D4 - Denial unravelling.mp3" type="audio/mpeg">
-your browser ant play the music lil bro
+your browser cant play the music lil bro
 </audio>
 
 <script>
@@ -29,7 +47,7 @@ your browser ant play the music lil bro
     const music = document.getElementById('bg-music');
     music.play();
   }, { once: true });
-</script>
+ </script>
 
 
 
