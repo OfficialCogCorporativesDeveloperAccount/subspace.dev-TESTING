@@ -6,27 +6,6 @@
   <li></li><li></li><li></li><li></li><li></li><li></li>
 </ul>
 
-<div class="snow-container" id="snow"></div>
-
-<script>
-  const snowContainer = document.getElementById("snow");
-  const flakeCount = 45;
-
-  for (let i = 0; i < flakeCount; i++) {
-    const flake = document.createElement("span");
-    flake.className = "snowflake";
-    flake.textContent = "❄";
-
-    flake.style.left = Math.random() * 100 + "vw";
-    flake.style.fontSize = Math.random() * 12 + 8 + "px";
-    flake.style.opacity = Math.random() * 0.7 + 0.3;
-    flake.style.animationDuration = Math.random() * 5 + 4 + "s";
-    flake.style.animationDelay = Math.random() * 5 + "s";
-
-    snowContainer.appendChild(flake);
-  }
-</script>
-
   </body>
   <head>
     <style>
