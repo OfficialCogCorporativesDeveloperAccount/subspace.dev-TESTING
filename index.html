@@ -120,7 +120,7 @@
 
 
   
-  <h1>
+  <h1 id="sound-title" role="button" tabindex="0" aria-label="Play a random subspace.dev sound" style="cursor: pointer;">
   subspace.dev
   </h1>
 
@@ -211,6 +211,34 @@ body {
 <source src="HoofHearted.mp3" type="audio/mpeg">
 your browser cant play the music lil bro
 </audio>
+
+<script>
+  const soundTitle = document.getElementById("sound-title");
+  const backgroundMusic = document.getElementById("bg-music");
+  const soundFiles = [
+    "too stupid.mp3",
+    "why would you click on me.mp3",
+    "i see dead people.mp3",
+    "i know all.mp3",
+    "how did we get here.mp3"
+  ];
+  let titleSound;
+
+  function playRandomTitleSound() {
+    if (titleSound) titleSound.pause();
+    backgroundMusic.pause();
+    titleSound = new Audio(soundFiles[Math.floor(Math.random() * soundFiles.length)]);
+    titleSound.play();
+  }
+
+  soundTitle.addEventListener("click", playRandomTitleSound);
+  soundTitle.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      playRandomTitleSound();
+    }
+  });
+</script>
 
 <script src="now-playing.js"></script>
 </html>
