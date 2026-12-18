@@ -120,11 +120,11 @@
 
 
   
-  <h1 id="sound-title" role="button" tabindex="0" aria-label="Play a random subspace.dev sound" style="cursor: pointer;">
+  <h1 class="subspacedevtitle" id="sound-title" role="button" tabindex="0" aria-label="Play a random subspace.dev sound" style="cursor: pointer;">
   subspace.dev
   </h1>
 
-  <h1 style="color: linear-gradiant(to right, red, green, blue, white);"  style="text-decoration: solid;">MERRY CHRISTMAS EVEN THOUGH IT'S NOT HERE!!! - The SubSpace.</h1>
+  <h1 class="MERRYCHRISTMAS">MERRY CHRISTMAS EVEN THOUGH IT'S NOT HERE!!! - The SubSpace.</h1>
   
 <h2>
 information
@@ -132,32 +132,35 @@ information
 
 <!-- the information pls dont delete -->
 
- <p>
+ <p class="percentage"
  subspace.dev is currently 15-30% complete.
  </p>
  
- <p>
+ <p class="releasedate"
  SUBSPACE.DEV RELEASES IN DECEMBER or JANUARY
  </p>
  
-<p>this website is used for the official subspace.dev projects and updates on a show that is being slowly worked on.</p>
+<p class="info">this website is used for the official subspace.dev projects and updates on a show that is being slowly worked on.</p>
+
+<a href="news.HTML" class="button yellow">News</a>
+<a href="changelogs.HTML" class="button pink">Changelogs</a>
  
- <h2>finished things</h2>
+ <h2 class="finishedthings">finished things</h2>
  <ul>
   <li>trailer</li>
   <li>subspace.dev github</li>
 </ul>
 
-<h2>unfinished things</h2>
+<h2 class="unfinishedthings">unfinished things</h2>
 <ul>
 	<li>subplace shop update</li>
   <li>subspace.dev and all webpages</li>
 	<li>subspace.dev discord</li>
 </ul>
 
-<h1>message from the big obobrblx</h1>
+<h1 class="IMPORTANT">message from the big obobrblx</h1>
 
-<p> p.s: dont dm me about anything (exept my friends) about subspace or subplace's work and/or status/state.</p>
+<p class="ps"> p.s: dont dm me about anything (exept my friends) about subspace or subplace's work and/or status/state.</p>
 
 <!-- the buttons for the yeah -->
 
@@ -192,9 +195,20 @@ information
     .red:hover { background-color: white;}
     .red:hover { color: black;}
 
+    /* credits */
     .black { background-color: #000000;}
     .black { color: white;}
     .black:hover { background-color: grey; }
+
+    /* news */
+    .yellow {   background: linear-gradient(to right, #fa0808, #0cf17f);}
+    .yellow {color: black}
+    .yellow:hover {background-color: #ffae00;}
+
+    /* changelogs */
+    .pink {background-color: pink;}
+    .pink {color: rgb(206, 206, 206);}
+    .pink:hover {background-color: rgb(235, 124, 179);}
 
   </style>
   
@@ -202,7 +216,7 @@ information
 
 <style> 
 body {
-  background: linear-gradient(to right, red, green, blue);
+  background: linear-gradient(to right, red, green, yellow, blue, white);
 }
 </style>
 
@@ -242,4 +256,7 @@ your browser cant play the music lil bro
 </script>
 
 <script src="now-playing.js"></script>
+<head>
+  <link rel="stylesheet" href="subspaceprojects.css">
+</head>
 </html>
